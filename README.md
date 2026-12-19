@@ -66,7 +66,7 @@ Karacabey'deki Belkar Ltd. için kurumsal site: Kent Kafe, sinema seansları ve 
 <td width="50%" valign="top">
 <a href="https://parksideqrmenu.netlify.app/"><img src="img/parkside.webp" alt="Parkside Cafe QR menü" width="100%"></a>
 <h3><a href="https://parksideqrmenu.netlify.app/">Parkside Cafe QR menü</a></h3>
-QR kodla açılan, baskı gerektirmeden güncellenen dijital menü.<br><sub>Müşteri işi · Astro</sub>
+QR kodla açılan mobil menü: kaydırdıkça ilerleyen 3D masa filmi üzerine kurulu, baskı gerektirmeden güncelleniyor.<br><sub>Müşteri işi · React · Vite · Blender</sub>
 </td>
 </tr>
 </table>
