@@ -35,8 +35,8 @@ Yapay zekâ kavramlarını ve araçlarını Türkçe anlatan etkileşimli atlas,
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="img/still.webp" alt="Still Breathing" width="100%">
-<h3>Still Breathing</h3>
+<img src="img/hbmd.webp" alt="Her Breath, My Debt" width="100%">
+<h3>Her Breath, My Debt</h3>
 Acil servis hemşiresinin vardiyalarıyla hasta kardeşinin bakımını birleştiren, Türkçe anlatı odaklı PC oyunu. <i>Geliştiriliyor.</i><br><sub>Godot 4 · C# · Ink</sub>
 </td>
 <td width="50%" valign="top">
